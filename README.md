@@ -21,12 +21,12 @@ An AI-powered SEO blog automation platform that generates SEO-optimized blog con
 * OpenAI API
 
 # Future Improvements
-Multi-language blog generation
-WordPress auto-publishing
-AI image enhancement
-User authentication
-Blog history dashboard
-Advanced SEO scoring
+Multi-language blog generation,
+WordPress auto-publishing,
+AI image enhancement,
+User authentication,
+Blog history dashboard,
+Advanced SEO scoring.
 
 
 
