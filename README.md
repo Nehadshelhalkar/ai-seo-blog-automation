@@ -18,6 +18,7 @@ An AI-powered SEO blog automation platform that generates SEO-optimized blog con
 * FastAPI
 * PostgreSQL
 * CSS/JavaScript
+* OpenAI API
 
 # Future Improvements
 Multi-language blog generation
@@ -27,5 +28,5 @@ User authentication
 Blog history dashboard
 Advanced SEO scoring
 
-* OpenAI API 
+
 
